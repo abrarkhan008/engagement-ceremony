@@ -1,0 +1,36 @@
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Great+Vibes&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.font-serif { font-family: "Playfair Display", serif; }
+.font-script { font-family: "Great Vibes", cursive; }
+.font-arabic { font-family: "Traditional Arabic", "Arabic Typesetting", serif; }
+
+@keyframes fade-in { from { opacity: 0; } to { opacity: 1; } }
+@keyframes slide-up { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-20px); } }
+@keyframes scroll { 0% { transform: translateY(0); } 30% { transform: translateY(15px); } 60% { transform: translateY(0); } }
+
+/* ADD THESE TWO NEW ANIMATIONS */
+@keyframes gradientShift { 
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes twinkle {
+  0%, 100% { opacity: 0; transform: scale(1); }
+  50% { opacity: 1; transform: scale(1.2); }
+}
+
+.animate-fade-in { animation: fade-in 1s ease-out; }
+.animate-slide-up { animation: slide-up 0.8s ease-out; }
+.animate-float { animation: float 3s ease-in-out infinite; }
+.animate-scroll { animation: scroll 2s ease-in-out infinite; }
+
+.delay-100 { animation-delay: 0.1s; }
+.delay-200 { animation-delay: 0.2s; }
+.delay-300 { animation-delay: 0.3s; }
+.delay-400 { animation-delay: 0.4s; }
