@@ -13,18 +13,6 @@
 @keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-20px); } }
 @keyframes scroll { 0% { transform: translateY(0); } 30% { transform: translateY(15px); } 60% { transform: translateY(0); } }
 
-/* ADD THESE TWO NEW ANIMATIONS */
-@keyframes gradientShift { 
-  0% { background-position: 0% 50%; }
-  50% { background-position: 100% 50%; }
-  100% { background-position: 0% 50%; }
-}
-
-@keyframes twinkle {
-  0%, 100% { opacity: 0; transform: scale(1); }
-  50% { opacity: 1; transform: scale(1.2); }
-}
-
 .animate-fade-in { animation: fade-in 1s ease-out; }
 .animate-slide-up { animation: slide-up 0.8s ease-out; }
 .animate-float { animation: float 3s ease-in-out infinite; }

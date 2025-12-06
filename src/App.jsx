@@ -35,7 +35,7 @@ const EngagementCeremony = () => {
     groom: "Ayub Khan",
     date: "December 13, 2025",
     time: "6:00 PM onwards",
-    venue: "Crystal Palace, Mysore",
+    venue: "Crystal palace Banquet hall Dr. Raj Kumar road kalyangiri Mysuru",
     mapLink: "https://maps.app.goo.gl/PxdkUqcyQmvenEvx8",
   };
 
@@ -392,8 +392,8 @@ const EngagementCeremony = () => {
                   }}
                 >
                   With the blessings of Allah and our families, we joyfully
-                  invite you to witness the beginning of our journey together.
-                  Your presence will add to the joy of this blessed occasion.
+                  invite you to witness the beginning of our journey . your
+                  presence will add more joy to this blessed occasion.
                 </p>
                 <div
                   style={{
@@ -735,7 +735,7 @@ const EngagementCeremony = () => {
             Join Our Celebration
           </h2>
           <p style={{ fontSize: "20px", color: "#4b5563", padding: "0 16px" }}>
-            Your presence would be a great honor for us. Please join us in
+            Your presence would be a great honour for us. Please join us in
             celebrating this joyous occasion.
           </p>
         </div>
