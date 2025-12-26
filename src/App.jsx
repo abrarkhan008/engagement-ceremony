@@ -31,9 +31,9 @@ const EngagementCeremony = () => {
   }, []);
 
   const ceremonyDetails = {
-    bride: "Syeda Laeba Iram",
-    groom: "Ayub Khan",
-    date: "December 13, 2025",
+    bride: "bride name ",
+    groom: "groom name",
+    date: "2026",
     time: "6:00 PM onwards",
     venue: "Crystal palace Banquet hall Dr. Raj Kumar road kalyangiri Mysuru",
     mapLink: "https://maps.app.goo.gl/PxdkUqcyQmvenEvx8",
